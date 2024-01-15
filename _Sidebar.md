@@ -2,4 +2,4 @@
 > 
 > “A good aphorism is too hard for the tooth of time and is not consumed by all millennia, although it serves every time for nourishment: this it is the great paradox of literature, the intransitory amid the changing, the food that always remains esteemed, like salt, and never loses its savor…”
 > 
-> － Nietzsche’s 💬 `Vermischte Meinungen und Sprüche` ＃ 168 `Lob der Sentenz`
+> － Nietzsche’s 💬 `Vermischte Meinungen und Sprüche` ＃ 168 `Lob der Sentenz`
